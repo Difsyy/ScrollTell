@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore how reducing short car trips can create cleaner, quieter, and safer streets with multiple co-benefits for communities across the UK.">
+    <title>Cleaner, Quieter, Safer Streets — Short-Trip Car Reduction</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Your next 5-minute drive could change everything.</h1>
+            <p class="hero-sub">Seven out of ten trips are under 5 miles—short enough to walk, cycle, or take the bus. Yet we keep driving. What if swapping just a few of these short car trips could unlock cleaner air, quieter streets, safer roads, and healthier communities? Scroll to see what's possible.</p>
+            <div class="hero-icons" aria-hidden="true">
+                <span role="img" aria-label="Car">🚗</span>
+                <span aria-hidden="true">➔</span>
+                <span role="img" aria-label="Walking">🚶</span>
+                <span role="img" aria-label="Bicycle">🚲</span>
+                <span role="img" aria-label="Bus">🚌</span>
+            </div>
+            <p class="scroll-hint" aria-label="Scroll down to explore the data">Scroll to explore ↓</p>
+        </div>
+    </header>
+
+    <main id="scrolly" role="main">
+        
+        <!-- Section 1: Most trips are short -->
+        <section id="step1" class="step" aria-labelledby="section1-title">
+            <div class="step-content">
+                <h2 id="section1-title">The hidden opportunity: most trips are short</h2>
+                <p>Think about your last 10 trips. According to national data, <strong>7 of them were under 5 miles</strong>—and <strong>2 or 3 were under 1 mile</strong>. These are distances you could easily walk, cycle, or take public transport.</p>
+                <p>Yet look at the chart: across hundreds of local authorities, <strong>nearly 4 in 10 households own 2 or more cars</strong>. In many areas, over half of all households have multiple vehicles sitting in driveways.</p>
+                <p><strong>Here's what this means:</strong> We have the infrastructure (our legs, bikes, buses) to replace most short trips. We just need to choose differently. The areas with the most multi-car households? They're also the places with the biggest potential for change.</p>
+            </div>
+            <div class="step-vis" aria-label="Chart showing distribution of households with 2 or more cars">
+                <div id="chart1" class="chart-container" role="img" aria-label="Histogram showing percentage of households with 2 or more cars across local authorities. Most areas cluster between 30-50% of households owning multiple cars."></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Co-benefits per place -->
+        <section id="step2" class="step" aria-labelledby="section2-title">
+            <div class="step-content">
+                <h2 id="section2-title">One change, five wins: the co-benefits stack up</h2>
+                <p>When we reduce short car trips, we don't just save fuel. We unlock a cascade of benefits that touch every part of community life.</p>
+                <p>Look at the top 10 local authorities with the highest potential. When you break down their co-benefits, you see something remarkable: <strong>physical activity gains dominate</strong>—people moving more naturally through their daily lives. But air quality improvements are massive too, along with quieter streets, less congestion, and safer roads.</p>
+                <p><strong>Each colored segment represents a different benefit:</strong> green for cleaner air, purple for more movement, blue for reduced congestion, orange for quieter streets, red for safer roads. Together, they show what's possible when communities shift even a fraction of short trips away from cars.</p>
+            </div>
+            <div class="step-vis" aria-label="Chart showing co-benefits breakdown">
+                <div id="chart2" class="chart-container" role="img" aria-label="Stacked bar chart showing co-benefits breakdown for top 10 local authorities. Each bar shows five colored segments representing air quality, noise reduction, congestion relief, road safety, and physical activity gains."></div>
+            </div>
+        </section>
+
+        <!-- Section 3: Car dependence vs gains -->
+        <section id="step3" class="step" aria-labelledby="section3-title">
+            <div class="step-content">
+                <h2 id="section3-title">The paradox: more cars mean more to gain</h2>
+                <p>Here's the counterintuitive truth: <strong>the most car-dependent places have the most to gain</strong> from reducing short trips.</p>
+                <p>Each dot on this chart represents a local authority. The further right (more multi-car households) and higher up (higher co-benefit potential), the bigger the opportunity. Notice the pattern? There's a clear upward trend.</p>
+                <p><strong>Why this matters:</strong> If you live in an area with high car ownership, you're not the problem—you're part of the solution. Your community stands to benefit the most from shifting even a small percentage of short trips. The infrastructure is already there (sidewalks, bike lanes, bus routes). The choice is yours.</p>
+                <p><em>Hover over any dot to see which local authority it represents and its specific potential.</em></p>
+            </div>
+            <div class="step-vis" aria-label="Chart showing relationship between car dependence and co-benefits">
+                <div id="chart3" class="chart-container" role="img" aria-label="Scatter plot showing relationship between car ownership and total co-benefit potential. Dots trend upward from left to right, showing that areas with more cars have more to gain."></div>
+            </div>
+        </section>
+
+        <!-- Section 4: Who breathes the worst air? -->
+        <section id="step4" class="step" aria-labelledby="section4-title">
+            <div class="step-content">
+                <h2 id="section4-title">The air we breathe: who pays the price?</h2>
+                <p>Air pollution isn't abstract. It's the NO₂ you inhale walking past busy roads, the PM2.5 particles that enter your bloodstream, the pollution that makes asthma worse and cuts lives short.</p>
+                <p>In Wales, we can see exactly which communities bear the heaviest burden. The scatter plot shows current NO₂ levels against potential air quality improvements. <strong>Places with worse air today have the most to gain</strong>—but even areas with relatively clean air can get cleaner.</p>
+                <p>The top chart below shows the 10 Welsh authorities with the highest current NO₂ levels. These are the places where reducing short car trips would have the most immediate, measurable impact on the air people breathe every day.</p>
+                <p><strong>Remember:</strong> During COVID-19 lockdowns, when traffic dropped dramatically, NO₂ levels fell by 42% and asthma hospital admissions dropped by 41%. That's the kind of change possible when we choose differently.</p>
+            </div>
+            <div class="step-vis" aria-label="Charts showing air quality data for Wales">
+                <div id="chart4" class="chart-container" role="img" aria-label="Scatter plot showing current NO2 levels versus air quality co-benefit potential for Welsh authorities. Higher current pollution correlates with higher potential gains."></div>
+                <div id="chart5" class="chart-container chart-container-tall" role="img" aria-label="Bar chart showing top 10 Welsh authorities by NO2 levels, ranked from highest to lowest pollution."></div>
+            </div>
+        </section>
+
+        <!-- Section 5: Who should move first? -->
+        <section id="step5" class="step" aria-labelledby="section5-title">
+            <div class="step-content">
+                <h2 id="section5-title">The priority list: where change matters most</h2>
+                <p>Not all communities are equal when it comes to potential impact. Some areas tick all the boxes: high car dependence, massive co-benefit potential, and often worse air quality or safety challenges today.</p>
+                <p>These are the <strong>priority local authorities</strong>—the places where reducing short car trips would deliver the biggest combined wins. They're ranked by a composite score that considers car ownership, total co-benefit potential, and current air quality.</p>
+                <p><strong>If you live in one of these areas, you're in a position to lead change.</strong> Your choices—walking that 10-minute trip instead of driving, cycling to the shops, taking the bus—add up faster here. Every short trip swapped creates more impact than in other areas.</p>
+                <p>But even if your area isn't on this list, your choices still matter. Every short trip swapped anywhere contributes to cleaner air, quieter streets, and safer roads.</p>
+            </div>
+            <div class="step-vis" aria-label="Chart showing priority local authorities">
+                <div id="chart6" class="chart-container" role="img" aria-label="Bar chart showing top 10 priority local authorities for short trip reduction, ranked by composite priority score combining car ownership, co-benefit potential, and air quality."></div>
+            </div>
+        </section>
+
+        <!-- Section 6: What we leave on the table -->
+        <section id="step6" class="step" aria-labelledby="section6-title">
+            <div class="step-content">
+                <h2 id="section6-title">The cost of inaction: what we're leaving behind</h2>
+                <p>This chart shows what we're collectively missing out on—right now, today—by continuing to drive short trips we could easily replace.</p>
+                <p>When you sum up the co-benefits across all local authorities, <strong>physical activity gains tower above everything else</strong>. That's because every short trip swapped means someone moving their body instead of sitting in a car. Two 10-minute walks a day? That's 100 minutes of movement a week—two-thirds of the WHO's recommended 150 minutes, without ever "working out."</p>
+                <p>But look at the other bars too: massive air quality improvements, significant noise reduction, substantial congestion relief, and meaningful road safety gains. These aren't abstract numbers. They represent:</p>
+                <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem;">
+                    <li><strong>Fewer asthma attacks</strong> from cleaner air</li>
+                    <li><strong>Better sleep</strong> from quieter streets</li>
+                    <li><strong>Time saved</strong> from less congestion (we lose 2.5 days per year stuck in traffic)</li>
+                    <li><strong>Fewer serious injuries</strong> from safer roads</li>
+                    <li><strong>Better health</strong> from daily movement</li>
+                </ul>
+                <p><strong>This is what's on the table. This is what we're choosing to leave behind every time we drive a trip we could walk, cycle, or take the bus.</strong></p>
+            </div>
+            <div class="step-vis" aria-label="Chart showing total co-benefits by type">
+                <div id="chart7" class="chart-container" role="img" aria-label="Bar chart showing total co-benefits by type across all local authorities. Physical activity shows the largest bar, followed by air quality, with other benefits represented proportionally."></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Call to Action -->
+    <footer class="cta-section" role="contentinfo">
+        <div class="cta-content">
+            <h2>Your next trip is a choice. Make it count.</h2>
+            <p>You've seen the data. You've seen the potential. Now it's time to act. Next time you're about to drive somewhere, ask yourself: <strong>"Do I really need the car for this?"</strong></p>
+            <p style="font-size: 1.25rem; margin-bottom: 2rem;">For trips under 5 miles, choose your feet, your wheels, or the bus first. Keep the car for when you truly need it.</p>
+            
+            <div class="cta-cards">
+                <article class="card">
+                    <h3>For Residents & Students</h3>
+                    <p><strong>Start small.</strong> Pick one short trip this week—to the shops, to a friend's, to campus—and walk, cycle, or take the bus instead. Notice how it feels. Then do it again. Support local campaigns for safer streets, better bike lanes, and more reliable public transport. Your voice matters.</p>
+                </article>
+                <article class="card">
+                    <h3>For Community Groups</h3>
+                    <p><strong>Share this story.</strong> Use these visuals in your meetings, newsletters, and social media. Start conversations about what's possible in your area. Organize walking groups, bike trains, or bus buddy systems. Change happens when communities come together around a shared vision.</p>
+                </article>
+            </div>
+            
+            <p style="margin-top: 3rem; font-size: 1rem; opacity: 0.9;">The data is clear. The choice is yours. The benefits are real.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/charts.js"></script>
+    <script src="scripts/scroller.js"></script>
+</body>
+</html>
